@@ -1,0 +1,42 @@
+{
+  "name": "Nousheen's Life Tracker - Complete",
+  "short_name": "Life Tracker",
+  "description": "Complete life management with Personal, Health, Ramadan & Professional tracking",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "lifestyle", "health"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Add Prayer",
+      "short_name": "Prayer",
+      "description": "Track daily prayers",
+      "url": "./index.html#religious",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Add Task",
+      "short_name": "Task",
+      "description": "Add new task",
+      "url": "./index.html#professional",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
